@@ -1,0 +1,981 @@
+{
+  "study_site": {
+    "name": "Srivilliputhur, Virudhunagar, Tamil Nadu, India",
+    "latitude": 9.51272,
+    "longitude": 77.63369,
+    "coordinate_source": "Open-Meteo Geocoding API; place feature PPL; population 75,396",
+    "geocoded_coordinate": {
+      "latitude": 9.51272,
+      "longitude": 77.63369
+    }
+  },
+  "study_period": {
+    "start": "2021-01-01",
+    "end": "2025-12-31",
+    "days": 1826
+  },
+  "retrieved_at_utc": "2026-11-07T05:24:20+00:00",
+  "sources": {
+    "nasa_power": {
+      "url": "https://power.larc.nasa.gov/",
+      "product": "Daily point data; Renewable Energy community",
+      "latitude": 9.513,
+      "longitude": 77.634,
+      "parameters": [
+        "ALLSKY_SFC_SW_DWN",
+        "WS10M",
+        "T2M",
+        "PRECTOTCORR"
+      ],
+      "time_standard": "LST (NASA POWER API default)"
+    },
+    "open_meteo_era5": {
+      "url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "dataset": "ERA5 daily archive",
+      "latitude": 9.5,
+      "longitude": 77.75,
+      "units": {
+        "time": "iso8601",
+        "shortwave_radiation_sum": "MJ/m²",
+        "temperature_2m_mean": "°C",
+        "precipitation_sum": "mm",
+        "wind_speed_10m_mean": "m/s"
+      },
+      "timezone": "UTC"
+    }
+  },
+  "metrics": {
+    "solar": {
+      "paired_days": 1826,
+      "power_mean": 5.026125355969332,
+      "era5_mean": 5.182765912133382,
+      "bias_era5_minus_power": 0.15664055616405037,
+      "mae": 0.5736842217354267,
+      "rmse": 0.7252060803942627,
+      "pearson_r": 0.8590145885860669
+    },
+    "wind10m": {
+      "paired_days": 1826,
+      "power_mean": 2.4501642935377874,
+      "era5_mean": 1.9009802847754655,
+      "bias_era5_minus_power": -0.549184008762322,
+      "mae": 0.6466100766703177,
+      "rmse": 0.9021334394682368,
+      "pearson_r": 0.7362258139321707
+    },
+    "temperature": {
+      "paired_days": 1826,
+      "power_mean": 25.081495071193867,
+      "era5_mean": 28.9802300109529,
+      "bias_era5_minus_power": 3.898734939759036,
+      "mae": 3.898789704271632,
+      "rmse": 4.0927337837628235,
+      "pearson_r": 0.822683162954382
+    },
+    "precipitation": {
+      "paired_days": 1826,
+      "power_mean": 3.722393209200438,
+      "era5_mean": 3.1489047097480833,
+      "bias_era5_minus_power": -0.5734884994523549,
+      "mae": 3.022064622124863,
+      "rmse": 6.662715178419412,
+      "pearson_r": 0.5218139363539966
+    }
+  },
+  "monthly_means": {
+    "solar": [
+      {
+        "month": 1,
+        "power": 4.807983225806452,
+        "era5": 4.660340501792115
+      },
+      {
+        "month": 2,
+        "power": 6.012813475177305,
+        "era5": 6.088731284475966
+      },
+      {
+        "month": 3,
+        "power": 6.26786,
+        "era5": 6.514677419354839
+      },
+      {
+        "month": 4,
+        "power": 5.867332,
+        "era5": 6.111648148148149
+      },
+      {
+        "month": 5,
+        "power": 5.070843225806452,
+        "era5": 5.273781362007169
+      },
+      {
+        "month": 6,
+        "power": 5.024195333333333,
+        "era5": 5.339814814814815
+      },
+      {
+        "month": 7,
+        "power": 4.400526451612904,
+        "era5": 4.865949820788531
+      },
+      {
+        "month": 8,
+        "power": 4.913961935483871,
+        "era5": 5.260752688172043
+      },
+      {
+        "month": 9,
+        "power": 5.072416666666666,
+        "era5": 5.399055555555556
+      },
+      {
+        "month": 10,
+        "power": 4.526876129032258,
+        "era5": 4.55241935483871
+      },
+      {
+        "month": 11,
+        "power": 3.9922766666666667,
+        "era5": 3.7463333333333333
+      },
+      {
+        "month": 12,
+        "power": 4.440756129032258,
+        "era5": 4.457186379928316
+      }
+    ],
+    "wind10m": [
+      {
+        "month": 1,
+        "power": 2.1578064516129034,
+        "era5": 2.0681935483870966
+      },
+      {
+        "month": 2,
+        "power": 2.2579432624113474,
+        "era5": 2.092127659574468
+      },
+      {
+        "month": 3,
+        "power": 1.990709677419355,
+        "era5": 1.8375483870967741
+      },
+      {
+        "month": 4,
+        "power": 1.5666,
+        "era5": 1.5672666666666666
+      },
+      {
+        "month": 5,
+        "power": 2.494516129032258,
+        "era5": 1.9255483870967742
+      },
+      {
+        "month": 6,
+        "power": 3.2127333333333334,
+        "era5": 2.2967333333333335
+      },
+      {
+        "month": 7,
+        "power": 4.115741935483871,
+        "era5": 2.3395483870967744
+      },
+      {
+        "month": 8,
+        "power": 3.1366451612903226,
+        "era5": 1.9614193548387098
+      },
+      {
+        "month": 9,
+        "power": 2.920933333333333,
+        "era5": 2.0853333333333333
+      },
+      {
+        "month": 10,
+        "power": 1.7446451612903227,
+        "era5": 1.3128387096774194
+      },
+      {
+        "month": 11,
+        "power": 1.7147999999999999,
+        "era5": 1.425
+      },
+      {
+        "month": 12,
+        "power": 2.059096774193548,
+        "era5": 1.9100645161290322
+      }
+    ],
+    "temperature": [
+      {
+        "month": 1,
+        "power": 22.531548387096773,
+        "era5": 26.267096774193547
+      },
+      {
+        "month": 2,
+        "power": 24.17241134751773,
+        "era5": 27.529787234042555
+      },
+      {
+        "month": 3,
+        "power": 27.083935483870967,
+        "era5": 29.920645161290324
+      },
+      {
+        "month": 4,
+        "power": 28.1786,
+        "era5": 31.084666666666667
+      },
+      {
+        "month": 5,
+        "power": 26.80851612903226,
+        "era5": 30.559354838709677
+      },
+      {
+        "month": 6,
+        "power": 25.645733333333332,
+        "era5": 30.630666666666666
+      },
+      {
+        "month": 7,
+        "power": 25.212,
+        "era5": 29.887096774193548
+      },
+      {
+        "month": 8,
+        "power": 25.326516129032257,
+        "era5": 30.00193548387097
+      },
+      {
+        "month": 9,
+        "power": 25.127466666666667,
+        "era5": 30.068
+      },
+      {
+        "month": 10,
+        "power": 24.696516129032258,
+        "era5": 28.372258064516128
+      },
+      {
+        "month": 11,
+        "power": 23.4732,
+        "era5": 26.851333333333333
+      },
+      {
+        "month": 12,
+        "power": 22.70709677419355,
+        "era5": 26.546451612903226
+      }
+    ],
+    "precipitation": [
+      {
+        "month": 1,
+        "power": 2.402967741935484,
+        "era5": 2.5612903225806454
+      },
+      {
+        "month": 2,
+        "power": 0.3333333333333333,
+        "era5": 0.5212765957446809
+      },
+      {
+        "month": 3,
+        "power": 1.0659354838709678,
+        "era5": 0.6961290322580646
+      },
+      {
+        "month": 4,
+        "power": 3.259533333333333,
+        "era5": 2.5726666666666667
+      },
+      {
+        "month": 5,
+        "power": 4.975032258064516,
+        "era5": 3.5335483870967743
+      },
+      {
+        "month": 6,
+        "power": 3.0446666666666666,
+        "era5": 2.1666666666666665
+      },
+      {
+        "month": 7,
+        "power": 3.5465806451612902,
+        "era5": 2.452258064516129
+      },
+      {
+        "month": 8,
+        "power": 4.18883870967742,
+        "era5": 2.9683870967741934
+      },
+      {
+        "month": 9,
+        "power": 3.6618,
+        "era5": 1.8213333333333332
+      },
+      {
+        "month": 10,
+        "power": 6.858258064516129,
+        "era5": 6.4470967741935485
+      },
+      {
+        "month": 11,
+        "power": 7.3478,
+        "era5": 8.806
+      },
+      {
+        "month": 12,
+        "power": 3.7560645161290322,
+        "era5": 3.092258064516129
+      }
+    ]
+  },
+  "terrain": {
+    "source": "Open Topo Data / SRTM 90 m",
+    "sampling_radius_km": 5,
+    "rows": 9,
+    "columns": 9,
+    "valid_points": 81,
+    "min_elevation_m": 129.0,
+    "max_elevation_m": 282.0,
+    "center_elevation_m": 152.0
+  },
+  "agent_workflow": {
+    "ok": true,
+    "task": "site_analysis",
+    "provider": "Python agent workflow",
+    "agents": [
+      {
+        "id": "climate-summary-agent",
+        "name": "Climate Summary Agent",
+        "status": "completed",
+        "summary": "Calculated source-separated summaries for 2 climate dataset(s).",
+        "output": [
+          {
+            "source": "NASA POWER",
+            "recordCount": 1826,
+            "startDate": "2021-01-01",
+            "endDate": "2025-12-31",
+            "variables": {
+              "solar": {
+                "label": "Solar irradiation",
+                "unit": "kWh/m²/day",
+                "mean": 5.026125355969334,
+                "validDays": 1826,
+                "missingDays": 0,
+                "coveragePct": 100.0
+              },
+              "wind10m": {
+                "label": "Wind speed at 10 m",
+                "unit": "m/s",
+                "mean": 2.4501642935377856,
+                "validDays": 1826,
+                "missingDays": 0,
+                "coveragePct": 100.0
+              },
+              "temperature": {
+                "label": "Air temperature",
+                "unit": "°C",
+                "mean": 25.08149507119388,
+                "validDays": 1826,
+                "missingDays": 0,
+                "coveragePct": 100.0
+              },
+              "precipitation": {
+                "label": "Precipitation",
+                "unit": "mm/day",
+                "mean": 3.7223932092004435,
+                "validDays": 1826,
+                "missingDays": 0,
+                "coveragePct": 100.0
+              }
+            },
+            "monthly": [
+              {
+                "month": 1,
+                "solar": 4.807983225806452,
+                "wind10m": 2.1578064516129025,
+                "temperature": 22.531548387096763,
+                "precipitation": 2.4029677419354822
+              },
+              {
+                "month": 2,
+                "solar": 6.012813475177307,
+                "wind10m": 2.2579432624113474,
+                "temperature": 24.172411347517727,
+                "precipitation": 0.3333333333333333
+              },
+              {
+                "month": 3,
+                "solar": 6.2678600000000015,
+                "wind10m": 1.9907096774193542,
+                "temperature": 27.08393548387098,
+                "precipitation": 1.0659354838709678
+              },
+              {
+                "month": 4,
+                "solar": 5.867331999999997,
+                "wind10m": 1.5665999999999993,
+                "temperature": 28.1786,
+                "precipitation": 3.259533333333332
+              },
+              {
+                "month": 5,
+                "solar": 5.070843225806454,
+                "wind10m": 2.49451612903226,
+                "temperature": 26.80851612903225,
+                "precipitation": 4.975032258064518
+              },
+              {
+                "month": 6,
+                "solar": 5.02419533333333,
+                "wind10m": 3.2127333333333343,
+                "temperature": 25.645733333333347,
+                "precipitation": 3.044666666666666
+              },
+              {
+                "month": 7,
+                "solar": 4.400526451612903,
+                "wind10m": 4.11574193548387,
+                "temperature": 25.212,
+                "precipitation": 3.5465806451612885
+              },
+              {
+                "month": 8,
+                "solar": 4.913961935483871,
+                "wind10m": 3.136645161290323,
+                "temperature": 25.32651612903227,
+                "precipitation": 4.18883870967742
+              },
+              {
+                "month": 9,
+                "solar": 5.072416666666664,
+                "wind10m": 2.9209333333333336,
+                "temperature": 25.12746666666667,
+                "precipitation": 3.661799999999997
+              },
+              {
+                "month": 10,
+                "solar": 4.526876129032259,
+                "wind10m": 1.744645161290323,
+                "temperature": 24.696516129032254,
+                "precipitation": 6.858258064516129
+              },
+              {
+                "month": 11,
+                "solar": 3.992276666666669,
+                "wind10m": 1.7148,
+                "temperature": 23.4732,
+                "precipitation": 7.347800000000002
+              },
+              {
+                "month": 12,
+                "solar": 4.440756129032259,
+                "wind10m": 2.0590967741935495,
+                "temperature": 22.70709677419355,
+                "precipitation": 3.7560645161290314
+              }
+            ]
+          },
+          {
+            "source": "Open-Meteo ERA5",
+            "recordCount": 1826,
+            "startDate": "2021-01-01",
+            "endDate": "2025-12-31",
+            "variables": {
+              "solar": {
+                "label": "Solar irradiation",
+                "unit": "kWh/m²/day",
+                "mean": 5.182765912133378,
+                "validDays": 1826,
+                "missingDays": 0,
+                "coveragePct": 100.0
+              },
+              "wind10m": {
+                "label": "Wind speed at 10 m",
+                "unit": "m/s",
+                "mean": 1.900980284775465,
+                "validDays": 1826,
+                "missingDays": 0,
+                "coveragePct": 100.0
+              },
+              "temperature": {
+                "label": "Air temperature",
+                "unit": "°C",
+                "mean": 28.98023001095279,
+                "validDays": 1826,
+                "missingDays": 0,
+                "coveragePct": 100.0
+              },
+              "precipitation": {
+                "label": "Precipitation",
+                "unit": "mm/day",
+                "mean": 3.1489047097480865,
+                "validDays": 1826,
+                "missingDays": 0,
+                "coveragePct": 100.0
+              }
+            },
+            "monthly": [
+              {
+                "month": 1,
+                "solar": 4.660340501792114,
+                "wind10m": 2.0681935483870966,
+                "temperature": 26.267096774193543,
+                "precipitation": 2.5612903225806454
+              },
+              {
+                "month": 2,
+                "solar": 6.088731284475965,
+                "wind10m": 2.092127659574467,
+                "temperature": 27.529787234042555,
+                "precipitation": 0.5212765957446808
+              },
+              {
+                "month": 3,
+                "solar": 6.514677419354841,
+                "wind10m": 1.8375483870967737,
+                "temperature": 29.92064516129031,
+                "precipitation": 0.6961290322580647
+              },
+              {
+                "month": 4,
+                "solar": 6.111648148148149,
+                "wind10m": 1.5672666666666666,
+                "temperature": 31.084666666666653,
+                "precipitation": 2.572666666666667
+              },
+              {
+                "month": 5,
+                "solar": 5.27378136200717,
+                "wind10m": 1.9255483870967751,
+                "temperature": 30.559354838709677,
+                "precipitation": 3.533548387096775
+              },
+              {
+                "month": 6,
+                "solar": 5.339814814814811,
+                "wind10m": 2.2967333333333335,
+                "temperature": 30.630666666666656,
+                "precipitation": 2.1666666666666674
+              },
+              {
+                "month": 7,
+                "solar": 4.865949820788531,
+                "wind10m": 2.3395483870967744,
+                "temperature": 29.887096774193548,
+                "precipitation": 2.4522580645161294
+              },
+              {
+                "month": 8,
+                "solar": 5.260752688172044,
+                "wind10m": 1.9614193548387089,
+                "temperature": 30.00193548387097,
+                "precipitation": 2.968387096774194
+              },
+              {
+                "month": 9,
+                "solar": 5.399055555555556,
+                "wind10m": 2.0853333333333337,
+                "temperature": 30.068000000000016,
+                "precipitation": 1.8213333333333332
+              },
+              {
+                "month": 10,
+                "solar": 4.552419354838711,
+                "wind10m": 1.3128387096774188,
+                "temperature": 28.372258064516128,
+                "precipitation": 6.44709677419355
+              },
+              {
+                "month": 11,
+                "solar": 3.746333333333334,
+                "wind10m": 1.4250000000000003,
+                "temperature": 26.851333333333333,
+                "precipitation": 8.806
+              },
+              {
+                "month": 12,
+                "solar": 4.457186379928317,
+                "wind10m": 1.9100645161290322,
+                "temperature": 26.546451612903226,
+                "precipitation": 3.0922580645161286
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "data-quality-agent",
+        "name": "Data Quality Agent",
+        "status": "completed",
+        "summary": "Checked 2 climate dataset(s) for date gaps, missing values, and statistical flags.",
+        "output": [
+          {
+            "source": "NASA POWER",
+            "recordCount": 1826,
+            "missingValueCount": 0,
+            "dateGapCount": 0,
+            "anomalyFlagCount": 134,
+            "dateGaps": [],
+            "anomalyFlags": [
+              {
+                "date": "2021-01-06",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 17.65,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-12",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 16.49,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-13",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 21.81,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-14",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 16.56,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-15",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 26.62,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-16",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 115.56,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-17",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 13.39,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-04-15",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 13.78,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-05-07",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 13.53,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-05-13",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 16.05,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-05-14",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 16.17,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-05-15",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 13.74,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-05-26",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 21.92,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-06-04",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 19.67,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-06-05",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 19.01,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-07-01",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 20.65,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-08-09",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 18.73,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-09-15",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 17.54,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-09-24",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 26.25,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-09-27",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 13.52,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              }
+            ]
+          },
+          {
+            "source": "Open-Meteo ERA5",
+            "recordCount": 1826,
+            "missingValueCount": 0,
+            "dateGapCount": 0,
+            "anomalyFlagCount": 464,
+            "dateGaps": [],
+            "anomalyFlags": [
+              {
+                "date": "2021-01-04",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 4.2,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-05",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 12.4,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-06",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 14.0,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-07",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 8.4,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-08",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 12.3,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-09",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 3.6,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-10",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 7.3,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-11",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 31.1,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-12",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 40.9,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-13",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 30.0,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-14",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 6.3,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-15",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 4.8,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-16",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 3.8,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-20",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 4.2,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-01-29",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 3.7,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-03-10",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 8.6,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-04-12",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 7.7,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-04-13",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 5.1,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-04-14",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 8.7,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              },
+              {
+                "date": "2021-04-15",
+                "variable": "precipitation",
+                "label": "Precipitation",
+                "value": 18.4,
+                "unit": "mm/day",
+                "method": "Robust median absolute deviation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "terrain-analysis-agent",
+        "name": "Terrain Analysis Agent",
+        "status": "completed",
+        "summary": "Summarized 81 of 81 elevation points.",
+        "output": {
+          "source": "Open Topo Data ? SRTM 90 m",
+          "rows": 9,
+          "columns": 9,
+          "validPoints": 81,
+          "totalPoints": 81,
+          "minimumElevationM": 129.0,
+          "maximumElevationM": 282.0,
+          "localReliefM": 153.0,
+          "meanEstimatedSlopeDeg": 0.381961484880024,
+          "maxEstimatedSlopeDeg": 3.105240261924728,
+          "slopeCells": 49,
+          "samplingRadiusKm": 5.0,
+          "limitation": "Coarse elevation samples do not represent a parcel survey or detailed engineering DEM."
+        }
+      }
+    ]
+  }
+}

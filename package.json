@@ -1,0 +1,62 @@
+{
+  "name": "agentic-ai-site-intelligence",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evidence-oriented Electron workspace for renewable-energy site intelligence",
+  "main": "bootstrap.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "test:electron-storage": "electron tests\\electron-storage-smoke.js",
+    "build:ai": "python -m PyInstaller --noconfirm --clean --onefile --name site-intelligence-ai --paths python --distpath python\\dist --workpath python\\build --specpath python python\\ai_service.py",
+    "pack": "npm run build:ai && electron-builder --dir",
+    "build": "npm run build:ai && electron-builder --win",
+    "dist": "npm run build:ai && electron-builder"
+  },
+  "build": {
+    "appId": "com.siteintelligence.app",
+    "productName": "Site Intelligence",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false
+    },
+    "files": [
+      "main.js",
+      "bootstrap.js",
+      "config/**/*",
+      "electron/**/*",
+      "preload.js",
+      "report.js",
+      "renderer.js",
+      "analysis.js",
+      "index.html",
+      "styles.css",
+      "node_modules/leaflet/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "python\\dist\\site-intelligence-ai.exe",
+        "to": "ai\\site-intelligence-ai.exe"
+      }
+    ]
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "^26.18.0"
+  },
+  "allowScripts": {
+    "electron@45.0.0": true
+  }
+}

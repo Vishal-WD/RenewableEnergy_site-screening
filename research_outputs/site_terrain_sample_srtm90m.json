@@ -1,0 +1,416 @@
+{
+  "source": "Open Topo Data ? SRTM 90 m",
+  "source_url": "https://www.opentopodata.org/",
+  "dataset": "srtm90m",
+  "sampling_radius_km": 5,
+  "rows": 9,
+  "columns": 9,
+  "retrieved_at_utc": "2026-11-07T05:24:20+00:00",
+  "locations": [
+    {
+      "latitude": 9.4678,
+      "longitude": 77.58815,
+      "elevation_m": 148.0
+    },
+    {
+      "latitude": 9.4678,
+      "longitude": 77.59953,
+      "elevation_m": 146.0
+    },
+    {
+      "latitude": 9.4678,
+      "longitude": 77.61092,
+      "elevation_m": 141.0
+    },
+    {
+      "latitude": 9.4678,
+      "longitude": 77.6223,
+      "elevation_m": 140.0
+    },
+    {
+      "latitude": 9.4678,
+      "longitude": 77.63369,
+      "elevation_m": 136.0
+    },
+    {
+      "latitude": 9.4678,
+      "longitude": 77.64508,
+      "elevation_m": 132.0
+    },
+    {
+      "latitude": 9.4678,
+      "longitude": 77.65646,
+      "elevation_m": 137.0
+    },
+    {
+      "latitude": 9.4678,
+      "longitude": 77.66785,
+      "elevation_m": 136.0
+    },
+    {
+      "latitude": 9.4678,
+      "longitude": 77.67923,
+      "elevation_m": 136.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.58815,
+      "elevation_m": 148.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.59953,
+      "elevation_m": 149.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.61092,
+      "elevation_m": 143.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.6223,
+      "elevation_m": 141.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.63369,
+      "elevation_m": 139.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.64508,
+      "elevation_m": 138.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.65646,
+      "elevation_m": 133.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.66785,
+      "elevation_m": 130.0
+    },
+    {
+      "latitude": 9.47903,
+      "longitude": 77.67923,
+      "elevation_m": 131.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.58815,
+      "elevation_m": 153.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.59953,
+      "elevation_m": 149.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.61092,
+      "elevation_m": 148.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.6223,
+      "elevation_m": 144.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.63369,
+      "elevation_m": 142.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.64508,
+      "elevation_m": 139.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.65646,
+      "elevation_m": 134.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.66785,
+      "elevation_m": 133.0
+    },
+    {
+      "latitude": 9.49026,
+      "longitude": 77.67923,
+      "elevation_m": 129.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.58815,
+      "elevation_m": 158.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.59953,
+      "elevation_m": 157.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.61092,
+      "elevation_m": 152.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.6223,
+      "elevation_m": 151.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.63369,
+      "elevation_m": 143.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.64508,
+      "elevation_m": 140.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.65646,
+      "elevation_m": 138.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.66785,
+      "elevation_m": 135.0
+    },
+    {
+      "latitude": 9.50149,
+      "longitude": 77.67923,
+      "elevation_m": 131.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.58815,
+      "elevation_m": 162.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.59953,
+      "elevation_m": 157.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.61092,
+      "elevation_m": 154.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.6223,
+      "elevation_m": 155.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.63369,
+      "elevation_m": 152.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.64508,
+      "elevation_m": 146.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.65646,
+      "elevation_m": 140.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.66785,
+      "elevation_m": 138.0
+    },
+    {
+      "latitude": 9.51272,
+      "longitude": 77.67923,
+      "elevation_m": 133.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.58815,
+      "elevation_m": 167.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.59953,
+      "elevation_m": 164.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.61092,
+      "elevation_m": 161.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.6223,
+      "elevation_m": 161.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.63369,
+      "elevation_m": 157.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.64508,
+      "elevation_m": 152.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.65646,
+      "elevation_m": 146.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.66785,
+      "elevation_m": 143.0
+    },
+    {
+      "latitude": 9.52395,
+      "longitude": 77.67923,
+      "elevation_m": 139.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.58815,
+      "elevation_m": 176.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.59953,
+      "elevation_m": 172.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.61092,
+      "elevation_m": 169.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.6223,
+      "elevation_m": 169.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.63369,
+      "elevation_m": 160.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.64508,
+      "elevation_m": 157.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.65646,
+      "elevation_m": 153.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.66785,
+      "elevation_m": 147.0
+    },
+    {
+      "latitude": 9.53518,
+      "longitude": 77.67923,
+      "elevation_m": 142.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.58815,
+      "elevation_m": 191.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.59953,
+      "elevation_m": 188.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.61092,
+      "elevation_m": 182.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.6223,
+      "elevation_m": 177.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.63369,
+      "elevation_m": 170.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.64508,
+      "elevation_m": 166.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.65646,
+      "elevation_m": 161.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.66785,
+      "elevation_m": 157.0
+    },
+    {
+      "latitude": 9.54641,
+      "longitude": 77.67923,
+      "elevation_m": 148.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.58815,
+      "elevation_m": 216.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.59953,
+      "elevation_m": 209.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.61092,
+      "elevation_m": 201.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.6223,
+      "elevation_m": 202.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.63369,
+      "elevation_m": 184.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.64508,
+      "elevation_m": 177.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.65646,
+      "elevation_m": 173.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.66785,
+      "elevation_m": 282.0
+    },
+    {
+      "latitude": 9.55764,
+      "longitude": 77.67923,
+      "elevation_m": 156.0
+    }
+  ]
+}
